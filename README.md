@@ -25,8 +25,6 @@ Høyere råverdi betyr tørrere jord.
 
 ## Filer
 
-Begge sketsjene ligger i mappen `IN1060_aspire`:
-
 - `leader_final.ino` – koden for leader-enheten (knapp + LED).
 - `follower_final.ino` – koden for follower-enheten (sensor + knapp + LED).
 
